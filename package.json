@@ -1,0 +1,19 @@
+{
+  "name": "auth",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "Commented REST API with JWT authentication and role authorization",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "joi": "17.13.9",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
